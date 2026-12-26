@@ -1,0 +1,20 @@
+Origin: Axs Repo
+Label: Axs Repo
+Suite: stable
+Version: 1.0
+Codename: axs
+Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
+Components: main
+Description: 自用插件分享，有问题请卸载！！！
+Date: Sun, 27 Dec 2026 00:56:13 +0800
+NotAutomatic: No
+
+MD5Sum:
+ e3c33c0152280e4760db30fa0748b2a5 2657 Packages
+ 9dcc7b57c3ff6b1624a3b61869a99fc5 1298 Packages.gz
+SHA1:
+ 8ea53722d6c960b65dca6d3bf5bc93be5a8a9364 2657 Packages
+ a1432de1dda5275302deca759cb5332f5c9c1816 1298 Packages.gz
+SHA256:
+ 197c3293a73f06544d63e2f332e3cbf5055822509ee03b46c3bf0fce4cc4a89b 2657 Packages
+ 36f731c181755c4fd291b0377857a349ed879dd83057bd1bbb85a14cca2f9668 1298 Packages.gz

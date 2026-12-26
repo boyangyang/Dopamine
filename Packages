@@ -1,0 +1,50 @@
+Package: acreson.cj.atria.rootless
+Version: 2.2
+Architecture: iphoneos-arm64e
+Maintainer: Acreson <342080124@qq.com>
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
+Pre-Depends: rootless-compat (>= 0.9)
+Section: Acreson-插件(Tweaks)
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro
+Installed-Size: 724
+Description: 桌面自定义布局，内置中文.
+Filename: debs/acreson.cj.atria.rootless_repack.deb
+Size: 351006
+MD5sum: 61f7d1f14a4ab1dff0152348f86c7966
+SHA1: 17afcd38429e6a17226a1b19518fdb4a70a796a1
+SHA256: f860d8f81c63ac26ffd6d74d798ebe5456f014e0cac2e21bfb005a0bca3cfa96
+X-DebPush-File-Date: 2026-12-26T16:49:14Z
+
+Package: ai.akemi.appsyncunified
+Version: 116.0
+Architecture: iphoneos-arm64e
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Section: Tweaks
+Provides: appsync, net.angelxwind.appsyncunified
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Installed-Size: 700
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Filename: debs/ai.akemi.appsyncunified_repack.deb
+Size: 54792
+MD5sum: 4e0a7e4aa9f3119ae04023b4ac4c5b69
+SHA1: fed3e4097d994207b6f499ca0bef8ec078db4426
+SHA256: fb4634ab83676e261988f4739a3225b9651686745f050e4dea66ea2e917a5724
+X-DebPush-File-Date: 2026-12-26T16:49:14Z
+
+Package: apt.tinyapps.renet.rootless
+Version: 1.2.2
+Architecture: iphoneos-arm64e
+Maintainer: Tinyapps.cn
+Depends: firmware (>= 5.1.1)
+Pre-Depends: rootless-compat (>= 0.9)
+Section: System
+Description: 修复越狱后Cydia等各种软件无法联网的问题
+Filename: debs/apt.tinyapps.renet.rootless_repack.deb
+Size: 374444
+MD5sum: 90e9f0b8baea965d4dc28a1d2498009c
+SHA1: 0ed6c472f07f6f42ea8eedfdfaba7f3488687ba0
+SHA256: e366404b9823452353a6e711594b6a8b9227180dcc94c64daaa69f75a5503644
+X-DebPush-File-Date: 2026-12-26T16:49:14Z
+
