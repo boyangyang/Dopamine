@@ -1,0 +1,162 @@
+Package: org.coolstar.sileo
+Version: 5.2.0-30
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: Axs-Tweaks
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Filename: debs/org.coolstar.sileo_repack.deb
+Size: 3365206
+MD5sum: 5de6a1cb2e9117d7594f00eb5ca19a0b
+SHA1: b4e15598b4516cf2180090d98b1d895e31e366fb
+SHA256: cb6afd39b1e76f9c9d82fc728a790b9c6c8308d5f6df388a3746ee179f61e464
+X-DebPush-File-Date: 2026-12-26T17:18:50Z
+
+Package: preferenceloader
+Version: 2.2.8
+Architecture: iphoneos-arm64e
+Maintainer: ProcursusTeam <support@procurs.us>
+Depends: mobilesubstrate
+Section: System
+Installed-Size: 340
+Description: load preferences in style
+Filename: debs/preferenceloader_repack.deb
+Size: 30400
+MD5sum: 3595cdd5c757251f0eabaaba7d0613f5
+SHA1: 829f86f323bae2e665a0ee334c44150273d53a51
+SHA256: 6cd4838166d734a35f39b0909a988d902becabc650025028376507da6533a9d4
+X-DebPush-File-Date: 2026-12-26T17:18:50Z
+
+Package: wiki.qaq.umbra
+Version: 2.2.3
+Architecture: iphoneos-arm64e
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Depends: firmware (>= 15.0)
+Section: Utilities
+Conflicts: com.roothide.manager
+Replaces: com.roothide.manager
+Installed-Size: 1564
+Description: Hide custom firmware from apps in RootHide environments.
+Filename: debs/wiki.qaq.umbra_repack.deb
+Size: 1123238
+MD5sum: 6285cae9b8c3934b9eb177e2d76ddf03
+SHA1: d21e8ae25d759051e06e66b6c9056ce7c86b315d
+SHA256: 8e67cd45c9a663f9990831a11459948ebf131318c1b3ab39f6c55baf0ede02c3
+X-DebPush-File-Date: 2026-12-26T17:18:50Z
+
+Package: ws.hbang.alderis
+Version: 2.2
+Architecture: iphoneos-arm64e
+Maintainer: Acreson <342080124@qq.com>
+Depends: firmware (>= 15.0), uikittools
+Pre-Depends: rootless-compat (>= 0.9)
+Section: Acreson-依赖(Depends)
+Installed-Size: 2528
+Description: 颜色库
+Filename: debs/ws.hbang.alderis_repack.deb
+Size: 498472
+MD5sum: 20c5de1337b18b12872a536dd8947946
+SHA1: 30d96092b9d2a429d032a337c6efadd6cf96699a
+SHA256: 2b043af4d854fd9569644f063c88e42d8a0c0fd5ebc9ec2ceff8cbf3db1c6097
+X-DebPush-File-Date: 2026-12-26T17:18:51Z
+
+Package: ws.hbang.common
+Version: 2.0-51
+Architecture: iphoneos-arm64e
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Depends: firmware (>= 15.0)
+Section: Development
+Installed-Size: 3260
+Description: Support library for tweaks
+Filename: debs/ws.hbang.common_repack.deb
+Size: 647236
+MD5sum: 837d1b984e2422b4d077e1818ada1fd6
+SHA1: 123857a931c0e939e39227ee092abccf0b17b3f6
+SHA256: 9b13bca70b72866f66abda24e5423120dcace786fe0d2b8fbbcecc011749b6cd
+X-DebPush-File-Date: 2026-12-26T17:18:51Z
+
+Package: ws.hbang.newterm3
+Version: 3.0~beta1-1042+debug
+Architecture: iphoneos-arm64e
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
+Section: Terminal Support
+Conflicts: ws.hbang.newterm, ws.hbang.newterm2
+Replaces: ws.hbang.newterm, ws.hbang.newterm2
+Installed-Size: 31496
+Description: Powerful terminal app for iOS
+Filename: debs/ws.hbang.newterm3_repack.deb
+Size: 9602356
+MD5sum: ba3f611aed13a0cd64496eccd61152a3
+SHA1: f9ff089d8b67fdd51df2314f83836cd8ed0bbff4
+SHA256: ee99cac1a305d3dc5566a3067df0eaf0501603f5afe118d456b035010694e1f6
+X-DebPush-File-Date: 2026-12-26T17:18:55Z
+
+Package: xyz.cypwn.calculatorconverter
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: CyPwn
+Depends: mobilesubstrate
+Pre-Depends: rootless-compat (>= 0.9)
+Section: Tweaks
+Description: Add iOS 18 unit conversion to the Calculator app.
+Filename: debs/xyz.cypwn.calculatorconverter_repack.deb
+Size: 171820
+MD5sum: 81280b9989ac1cec8ccd6edb44a22c22
+SHA1: 8dfe39dcf71318b69c8587cf7fe9f9b39fe6f302
+SHA256: 7407247a0f28b82fa731951f141e6f4356049fa473b53445856b5b8e40f5c288
+X-DebPush-File-Date: 2026-12-26T17:18:55Z
+
+Package: xyz.cypwn.icleanerproenhanced
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: CyPwn
+Depends: mobilesubstrate, firmware (>= 15.0)
+Pre-Depends: rootless-compat (>= 0.9)
+Section: Tweaks
+Conflicts: com.korboy.icleanerprosearchbar
+Replaces: com.korboy.icleanerprosearchbar
+Installed-Size: 240
+Description: Search, favorites, real icons and polish for iCleaner Pro.
+ Adds a search bar and a Favorites tab to the Tweaks list, shows each tweak's
+ real icon, and lets you swipe right to favorite a tweak so it stays on top.
+ Shows the letter you're on while scrubbing the A-Z index, adds a Default Tab
+ setting, and keeps iCleaner running in the background.
+Filename: debs/xyz.cypwn.icleanerproenhanced_repack.deb
+Size: 195406
+MD5sum: e11ccda6a53a911e7754127b7c26a461
+SHA1: 2698a8f7ba71643c5b058018d6680bd482cb709d
+SHA256: 5b270e609d87df390435eb042e0ef3714c4cf7a0954328a5557aedf02374d7a4
+X-DebPush-File-Date: 2026-12-26T17:18:55Z
+
+Package: xyz.cypwn.lightshield
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: CyPwn
+Depends: preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
+Pre-Depends: rootless-compat (>= 0.9)
+Section: Tweaks
+Conflicts: cc.forcequit.lightshield
+Description: A tweak used to mitigate Coruna and DarkSword attacks. This is a lightweight security tool for jailbroken iOS (15 and above), designed as an alternative to the system’s Lockdown Mode. It reduces the risk of exploits (such as Coruna and DarkSword) by disabling WebKit’s JavaScript JIT compilation, thereby improving the overall security of browsers and apps.
+Filename: debs/xyz.cypwn.lightshield_repack.deb
+Size: 98462
+MD5sum: 36612cb1fc5aba782adc4812a2ac1cce
+SHA1: b3f19306c470a66eef0eab70fc9fddcee3547f38
+SHA256: 54366da38fcf6f1129bfe0e7b491aa82d79406f2a5e53f8e328e99e791edad0d
+X-DebPush-File-Date: 2026-12-26T17:18:55Z
+
+Package: zp.aemuloqs.rootless
+Version: 1.0.0-3
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Depends: mobilesubstrate (>= 0.9.5000)
+Section: Tweaks
+Installed-Size: 72
+Description: 锁屏界面解锁后双击手电筒或相机按钮,桌面双击或上滑分页小圆点!
+Filename: debs/zp.aemuloqs.rootless_repack.deb
+Size: 3326
+MD5sum: e0787ccfc0837280d418d39e5cdfec69
+SHA1: 43e4f244a000a7ea1b8f0816722a9e3ec0a82fd3
+SHA256: 399a5133c53533e27980fe815943c541597118e1eabbaec71c2131644eb911b2
+X-DebPush-File-Date: 2026-12-26T17:18:55Z
+
